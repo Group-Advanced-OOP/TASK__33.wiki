@@ -2,7 +2,6 @@ Welcome to the Group 2 Advanced OOP!
 
 # Team Roles 👥
 
-Mohamed Abdihakin 
 
 
 - Mohamed Abdihakin  → Git hub  
